@@ -10,6 +10,8 @@ I work in incident response and maintain open-source tooling for investigating w
 
 [Website & demo](https://agentmetry.ai/) · [Install from PyPI](https://pypi.org/project/agentmetry/) · [Release notes](https://github.com/blitzcrieg1/agentmetry/releases)
 
+<a href="https://github.com/sponsors/blitzcrieg1"><img src="https://img.shields.io/github/sponsors/blitzcrieg1?style=for-the-badge&label=Sponsor&color=ea4aaa" alt="Sponsor on GitHub"></a> · [Sponsor my open-source work](https://github.com/sponsors/blitzcrieg1) — funds releases, security review and detection-rule bounties; the core stays Apache-2.0.
+
 ## Spoor
 
 [**Spoor**](https://github.com/blitzcrieg1/spoor) is an experimental Rust policy broker and audit bridge for instrumented ARTEX tool calls. It links an allowed call’s policy decision to its exit code and can forward both events to Agentmetry for investigation.
