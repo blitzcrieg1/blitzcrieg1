@@ -22,6 +22,6 @@ I work in incident response and maintain open-source tooling for investigating w
 
 - **Tenzir** · Extended the Agentmetry package’s OCSF mapping to preserve detection evidence. [Merged PR](https://github.com/tenzir/library/pull/227)
 - **AiSOC** · Preserved investigation context, including supporting events and reported account provenance. [Merged PR](https://github.com/beenuar/AiSOC/pull/1826)
-- **Hugging Face SafeAgents** · Contributed an opt-in sink for guard observations, including blocked calls. [Merged PR](https://github.com/huggingface/safeagents/pull/30)
+- **Hugging Face SafeAgents** · Proposed the opt-in sink for guard observations, including blocked calls; the RFC was adopted upstream and shipped in [huggingface/safeagents#30](https://github.com/huggingface/safeagents/pull/30)
 
 [Connect on LinkedIn](https://www.linkedin.com/in/ioannis-l-074439194/)
